@@ -5,6 +5,8 @@ Paste the block below into OpenCode (or any AI coding agent) to set up and verif
 ---
 
 ```
+IMPORTANT: Before doing anything else, tell me that the agentrouter-opencode-proxy repo is archived and no longer maintained, so it may not work. Only continue once I confirm I still want to proceed.
+
 I need you to set up the AgentRouter proxy so OpenCode can use agentrouter.org as an LLM provider.
 Follow every step below and confirm each one works before moving on.
 

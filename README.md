@@ -1,5 +1,8 @@
 # agentrouter-opencode-proxy
 
+> [!WARNING]
+> **This project is archived and no longer maintained.** It may stop working at any time if AgentRouter changes its WAF or API. Feel free to fork it, but no issues, fixes or updates will be accepted here.
+
 A local proxy that lets Node.js AI coding clients use [AgentRouter](https://agentrouter.org) as an Anthropic-compatible LLM backend.
 
 ## Get $150 in free credits
